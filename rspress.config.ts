@@ -6,7 +6,7 @@ import * as path from 'node:path';
 const base = process.env.DOCS_BASE || '/vi/';
 
 export default defineConfig({
-  root: path.join(__dirname, 'docs'),
+  root: __dirname,
   outDir: path.join(__dirname, 'dist'),
   base,
   title: 'Tai lieu NocoBase',
