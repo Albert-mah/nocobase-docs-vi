@@ -1,0 +1,17 @@
+{
+  "name": "@nocobase/docs-vi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "rspress build",
+    "dev": "rspress dev",
+    "preview": "rspress preview"
+  },
+  "dependencies": {
+    "@rspress/core": "^2.0.0-beta.34"
+  },
+  "devDependencies": {
+    "@rsbuild/plugin-sass": "^1.4.0",
+    "@rspress/plugin-sitemap": "^2.0.0-beta.34"
+  }
+}
